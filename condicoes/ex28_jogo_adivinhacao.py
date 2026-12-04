@@ -1,13 +1,16 @@
-'''
-todo metodo tem parenteses no final ()
-
-Um método em Python é uma função que está vinculada a um objeto ou a uma classe. Enquanto uma função comum é independente, o método pertence a um objeto e opera diretamente sobre os dados ou comportamentos dele.
-'''
+# Todo metodo tem parenteses no final ()
 # Programa que faz o computador pensar em um numero inteiro de 0 a 5 e peça para o usuário tentar descobrir qual foi o número escolhido pelo computador. Mostre mensagem dizendo se o usuário acertou ou errou.
 
-tentativa = int(input('Tente adivinhar qual número estou pensando. Digite um número de 1 a 5: '))
+from random import randint # randint: sorteia um nº inteiro aleatório
 
-if tentativa == 3:
+computador = randint(0, 5)
+
+print('<><><>' * 5)
+print('Vou pensar num número de 0 a 5.')
+print('<><><>' * 5)
+tentativa = int(input('Que número estou pensando? Digite: '))
+
+if tentativa == computador:
     print('Parabéns! Você acertou!')
 else:
-    print('Você errou! O número correto era 3!')
+    print('Você errou!')
